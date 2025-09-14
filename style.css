@@ -1,0 +1,582 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+:root {
+    --black: #1B1722;
+    --white: #F0F0F0;
+    --pink: #ff6b81;
+    --box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+* {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.3s ease;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 7rem;
+    overflow-x: hidden;
+}
+
+html::-webkit-scrollbar {
+    width: .8rem;
+}
+
+html::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+html::-webkit-scrollbar-thumb {
+    background-color: var(--pink);
+    border-radius: 5rem;
+}
+
+body {
+    background-color: #f8f2f5;
+    /* زهر بارد وناعم */
+}
+
+
+/* Header */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.4rem 7%;
+    z-index: 999;
+    box-shadow: var(--box-shadow);
+}
+
+.header .logoContent {
+    display: flex;
+    align-items: center;
+}
+
+.header .logoContent .logo img {
+    height: 6rem;
+}
+
+.header .logoContent .logoName {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--black);
+}
+
+.header .navbar a {
+    font-size: 1.8rem;
+    margin-right: 2.5rem;
+    color: var(--black);
+    font-weight: 600;
+}
+
+.header .navbar a:hover {
+    color: var(--black);
+    border-bottom: 2px solid var(--pink);
+}
+
+.header .icon i {
+    font-size: 2rem;
+    margin-right: 1.5rem;
+    color: var(--black);
+    cursor: pointer;
+}
+
+.header .search {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 7%;
+    width: 50%;
+    height: 5rem;
+}
+
+.header .search.active {
+    display: block;
+}
+
+.header .search input {
+    width: 100%;
+    height: 100%;
+    font-size: 1.5rem;
+    background-color: var(--white);
+    color: var(--black);
+    border-radius: 1rem;
+    padding: 0.5rem 1rem;
+    box-shadow: var(--box-shadow);
+}
+
+#menu-bar {
+    display: none;
+}
+
+
+/* Home */
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(images/back.jpg) no-repeat center center;
+    background-size: cover;
+}
+
+.home .homeContent {
+    width: 50%;
+    padding: 4rem;
+    text-align: center;
+}
+
+.home .homeContent h2 {
+    font-size: 6rem;
+    color: var(--black);
+    margin-bottom: 2rem;
+    text-shadow: var(--box-shadow);
+}
+
+.home .homeContent p {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.home .homeContent .home-btn button {
+    font-size: 1.8rem;
+    background-color: var(--black);
+    color: var(--white);
+    border-radius: .7rem;
+    padding: .7rem 2.4rem;
+    cursor: pointer;
+}
+
+.home .homeContent .home-btn button:hover {
+    background-color: var(--pink);
+}
+
+
+/* Sections */
+
+section {
+    padding: 5rem 7%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 3rem;
+    color: var(--black);
+}
+
+
+/* Products */
+
+.product .product-row {
+    margin-bottom: 5rem;
+}
+
+.product .product-row .box {
+    background-color: var(--white);
+    border-radius: 2rem;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: var(--box-shadow);
+    max-width: 40rem;
+    margin: auto;
+}
+
+.product .product-row .img img {
+    width: 100%;
+    border-radius: 1rem;
+    object-fit: cover;
+}
+
+.product .product-row .img img:hover {
+    transform: scale(1.05);
+}
+
+.product .product-row .product-content h3 {
+    font-size: 3rem;
+    color: var(--black);
+}
+
+.product .product-row .product-content p {
+    font-size: 1.5rem;
+    color: var(--black);
+    line-height: 1.6;
+}
+
+.product .product-row .product-content .orderNow button {
+    font-size: 1.6rem;
+    background-color: var(--black);
+    color: var(--white);
+    border-radius: .7rem;
+    padding: .7rem 2rem;
+    cursor: pointer;
+}
+
+.product .product-row .product-content .orderNow button:hover {
+    background-color: var(--pink);
+}
+
+
+/* Blogs */
+
+.blogs {
+    background-size: cover;
+    background-position: center;
+}
+
+.blogs .blogs-row .box {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--white);
+    border-radius: 2rem;
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+}
+
+.blogs .blogs-row .box .img {
+    flex: 1 1 45rem;
+}
+
+.blogs .blogs-row .box .img img {
+    width: 100%;
+    padding: 2rem;
+}
+
+.blogs .blogs-row .box .content {
+    flex: 1 1 45rem;
+    padding: 2rem;
+}
+
+.blogs .blogs-row .box .content h3 {
+    font-size: 3rem;
+    color: var(--black);
+}
+
+.blogs .blogs-row .box .content p {
+    font-size: 1.6rem;
+    color: var(--black);
+    margin: 1rem 0;
+}
+
+.blogs .blogs-row .box .content a {
+    font-size: 1.8rem;
+    color: var(--pink);
+}
+
+.blogs .blogs-row .box .content a:hover {
+    text-decoration: underline;
+}
+
+
+/* Newsletter */
+
+.newsletter {
+    background: url(images/new.jpg) no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 5rem 7%;
+    position: relative;
+}
+
+.newsletter::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.newsletter form {
+    position: relative;
+    z-index: 2;
+    max-width: 50rem;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 3rem;
+    border-radius: 2rem;
+    box-shadow: var(--box-shadow);
+}
+
+.newsletter form h3 {
+    font-size: 2.5rem;
+    color: var(--black);
+    margin-bottom: 1.5rem;
+}
+
+.newsletter form input {
+    width: 100%;
+    margin-bottom: 1.2rem;
+    padding: 1rem;
+    font-size: 1.6rem;
+    border-radius: 1rem;
+    border: 1px solid #ccc;
+}
+
+.newsletter form input[type="submit"] {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+.newsletter form input[type="submit"]:hover {
+    background-color: var(--pink);
+    color: var(--white);
+}
+
+
+/* Review */
+
+.review {
+    /* background: #f8f2f5; */
+}
+
+.review .review-row .swiper-slide.box {
+    background-color: var(--white);
+    border-radius: 2rem;
+    padding: 3rem 2rem;
+    box-shadow: var(--box-shadow);
+    text-align: center;
+}
+
+.review .client-review p {
+    font-size: 1.8rem;
+    color: #555;
+    font-style: italic;
+}
+
+.review .client-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.review .client-info .img img {
+    width: 8rem;
+    height: 8rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--pink);
+}
+
+.review .client-info .clientDetailed h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.review .client-info .clientDetailed p {
+    font-size: 1.5rem;
+    color: #777;
+    margin-top: 0.3rem;
+}
+
+
+/* Swiper Controls */
+
+.swiper-button-next,
+.swiper-button-prev {
+    color: var(--pink);
+    width: 3rem;
+    height: 3rem;
+}
+
+.swiper-pagination-bullet {
+    background-color: var(--pink);
+}
+
+
+/* Footer */
+
+.footer {
+    position: relative;
+    background: url(images/footer.jpg) no-repeat center center;
+    background-size: cover;
+    color: var(--white);
+    z-index: 1;
+}
+
+.footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+.footer .box-container,
+.footer .share,
+.footer .credit {
+    position: relative;
+    z-index: 1;
+}
+
+.footer .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 2rem;
+    padding: 3rem 7%;
+}
+
+.footer .mainBox .content {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.footer .mainBox .content img {
+    height: 7rem;
+}
+
+.footer .mainBox .content h1 {
+    font-size: 2rem;
+    color: var(--white);
+}
+
+.footer .mainBox p {
+    font-size: 1.6rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+.footer .box h3 {
+    font-size: 2rem;
+    color: var(--white);
+    margin-bottom: 1rem;
+}
+
+.footer .box a {
+    display: block;
+    font-size: 1.5rem;
+    color: var(--white);
+    padding: 0.5rem 0;
+}
+
+.footer .box a i {
+    padding-right: .5rem;
+}
+
+.footer .box a:hover {
+    color: var(--pink);
+    transform: translateX(5px);
+}
+
+.footer .share {
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.footer .share a {
+    display: inline-block;
+    height: 4rem;
+    width: 4rem;
+    line-height: 4rem;
+    font-size: 2rem;
+    color: var(--white);
+    background: var(--black);
+    margin: 0 .5rem;
+    border-radius: 50%;
+}
+
+.footer .share a:hover {
+    background: var(--white);
+    color: var(--black);
+}
+
+.footer .credit {
+    text-align: center;
+    font-size: 1.6rem;
+    padding: 2rem 0;
+    color: var(--white);
+}
+
+.footer .credit span {
+    color: var(--pink);
+    font-weight: bold;
+}
+
+
+/* Responsive */
+
+@media (max-width: 991px) {
+    html {
+        font-size: 55%;
+    }
+    .header {
+        padding: 1.3rem 3rem;
+    }
+    .home .homeContent {
+        width: 80%;
+        margin: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        display: none;
+    }
+    .navbar.active {
+        display: block;
+    }
+    #menu-bar {
+        display: inline-block;
+    }
+    .header .navbar {
+        position: absolute;
+        top: 100%;
+        right: -100%;
+        width: 25rem;
+        background-color: var(--white);
+        height: 80vh;
+        padding: 2rem;
+        box-shadow: var(--box-shadow);
+    }
+    .header .navbar.active {
+        right: 0;
+    }
+    .header .navbar a {
+        display: block;
+        font-size: 2rem;
+        margin: 1.5rem 0;
+    }
+    .home .homeContent {
+        width: 90%;
+    }
+    .blogs .blogs-row .box {
+        flex-direction: column;
+        text-align: center;
+    }
+    .blogs .blogs-row .box .img,
+    .blogs .blogs-row .box .content {
+        flex: 1 1 100%;
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    html {
+        font-size: 50%;
+    }
+}
